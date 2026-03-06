@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_drive">
+
+    <fragment
+        android:id="@+id/nav_drive"
+        android:name="com.scentsafe.android.ui.driving.DrivingFragment"
+        android:label="@string/tab_drive"
+        tools:layout="@layout/fragment_driving">
+        <action
+            android:id="@+id/action_driving_to_ride_detail"
+            app:destination="@id/rideDetailFragment"
+            app:popUpTo="@id/nav_drive"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_history"
+        android:name="com.scentsafe.android.ui.history.RideHistoryFragment"
+        android:label="@string/tab_history"
+        tools:layout="@layout/fragment_ride_history">
+        <action
+            android:id="@+id/action_ride_history_to_ride_detail"
+            app:destination="@id/rideDetailFragment"
+            app:popUpTo="@id/nav_history"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_buddy"
+        android:name="com.scentsafe.android.ui.alertness.AlertnessDashboardFragment"
+        android:label="@string/tab_buddy"
+        tools:layout="@layout/fragment_alertness_dashboard" />
+
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.scentsafe.android.ui.settings.SettingsFragment"
+        android:label="@string/tab_settings"
+        tools:layout="@layout/fragment_settings" />
+
+    <fragment
+        android:id="@+id/rideDetailFragment"
+        android:name="com.scentsafe.android.ui.history.RideDetailFragment"
+        android:label="@string/tab_history"
+        tools:layout="@layout/fragment_ride_detail">
+        <argument
+            android:name="rideId"
+            app:argType="string" />
+    </fragment>
+</navigation>

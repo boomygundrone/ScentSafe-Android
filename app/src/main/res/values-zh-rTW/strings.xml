@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ScentSafe</string>
+
+    <!-- Login -->
+    <string name="continue_as_guest">以訪客身份繼續</string>
+    <string name="terms_title">使用條款</string>
+    <string name="accept">接受</string>
+    <string name="decline">拒絕</string>
+    <string name="i_agree_terms">我已閱讀並同意使用條款</string>
+
+    <!-- Onboarding -->
+    <string name="calibrate_face">校準面部</string>
+    <string name="device_setup">裝置設定</string>
+    <string name="guided_calibration">系統檢查</string>
+    <string name="feature_walkthrough">功能導覽</string>
+    <string name="onboarding_complete">準備就緒！</string>
+    <string name="enter_scentsafe">進入 ScentSafe</string>
+    <string name="skip">略過</string>
+    <string name="next">下一步</string>
+    <string name="begin">開始</string>
+    <string name="im_ready">我準備好了</string>
+    <string name="start_driving">開始駕駛</string>
+    <string name="got_it">了解！</string>
+    <string name="start_check">開始檢查</string>
+    <string name="continue_text">繼續</string>
+    <string name="retry">重試</string>
+
+    <!-- Calibration Steps -->
+    <string name="step_neutral">步驟1：自然看向鏡頭</string>
+    <string name="step_eyes_closed">步驟2：輕輕閉上眼睛</string>
+    <string name="step_mouth_open">步驟3：張大嘴巴（打哈欠）</string>
+
+    <!-- Tabs -->
+    <string name="tab_drive">駕駛</string>
+    <string name="tab_history">歷史</string>
+    <string name="tab_buddy">夥伴</string>
+    <string name="tab_insights">分析</string>
+    <string name="tab_settings">設定</string>
+
+    <!-- Driving Mode -->
+    <string name="start_drive">開始駕駛</string>
+    <string name="end_drive">結束駕駛</string>
+    <string name="tap_start_drive_below">按下方開始駕駛</string>
+    <string name="calibrating">校準中… %1$d/%2$d</string>
+    <string name="eye_fatigue">眼部疲勞</string>
+    <string name="drowsiness">疲勞度</string>
+    <string name="focus">專注度</string>
+
+    <!-- States -->
+    <string name="state_normal">正常</string>
+    <string name="state_warning">警告</string>
+    <string name="state_danger">危險</string>
+
+    <!-- Alertness Dashboard -->
+    <string name="alertness">警覺狀態</string>
+    <string name="driving_behavior">駕駛行為</string>
+    <string name="points">積分</string>
+    <string name="perfect_rides">完美駕駛</string>
+    <string name="take_a_rest">休息一下</string>
+    <string name="im_back">我回來了！</string>
+    <string name="resting">休息中…</string>
+    <string name="min_to_full_recharge">完全充電需要 %d 分鐘</string>
+    <string name="ride_history">駕駛歷史</string>
+    <string name="rides_count">%d 次駕駛</string>
+    <string name="ai_insights">AI 分析</string>
+    <string name="more_insights_coming">更多個人化分析即將推出</string>
+
+    <!-- Ride History -->
+    <string name="no_rides_yet">尚無駕駛記錄</string>
+    <string name="start_driving_to_see_history">開始駕駛即可在此查看歷史。</string>
+    <string name="perfect">完美</string>
+    <string name="total_rides">總駕駛次數</string>
+    <string name="avg_score">平均分數</string>
+
+    <!-- Settings -->
+    <string name="settings">設定</string>
+    <string name="device_calibration">裝置與校準</string>
+    <string name="bluetooth_device">藍牙裝置</string>
+    <string name="connected">已連接</string>
+    <string name="not_connected">未連接</string>
+    <string name="recalibrate">重新校準基線面部數據</string>
+    <string name="appearance">外觀</string>
+    <string name="light">淺色</string>
+    <string name="dark">深色</string>
+    <string name="switch_theme">切換深色與淺色模式</string>
+    <string name="text_size">文字大小</string>
+    <string name="alertness_buddy">警覺夥伴</string>
+    <string name="choose_buddy">選擇夥伴</string>
+    <string name="shift_mode">班次模式</string>
+    <string name="shift_mode_desc">在時間弧上顯示班次進度</string>
+    <string name="shift_start">班次開始</string>
+    <string name="shift_end">班次結束</string>
+    <string name="preferences">偏好設定</string>
+    <string name="sound_alerts">聲音提醒</string>
+    <string name="sound_alerts_desc">設定警告與疲勞提示音效</string>
+    <string name="language">語言</string>
+    <string name="faq_help">常見問題</string>
+    <string name="faq_help_desc">了解如何使用 ScentSafe</string>
+    <string name="about">關於</string>
+    <string name="version">版本 1.0.0</string>
+    <string name="select_language">選擇語言</string>
+    <string name="cancel">取消</string>
+
+    <!-- BLE -->
+    <string name="bluetooth_devices">藍牙裝置</string>
+    <string name="scanning_for_devices">正在搜尋裝置…</string>
+    <string name="unknown_device">未知裝置</string>
+    <string name="disconnect">中斷連接</string>
+    <string name="scan">搜尋</string>
+    <string name="stop">停止</string>
+    <string name="close">關閉</string>
+
+    <!-- Sleep Check -->
+    <string name="sleep_check_title">你睡得好嗎？</string>
+    <string name="sleep_check_desc">睡眠品質影響駕駛警覺度</string>
+    <string name="confirm">確認</string>
+    <string name="lets_go">出發！</string>
+
+    <!-- Characters -->
+    <string name="battery_buddy">電池夥伴</string>
+    <string name="sleepy_cat">瞌睡貓</string>
+    <string name="coffee_buddy">咖啡夥伴</string>
+    <string name="night_owl">夜貓頭鷹</string>
+    <string name="pillow_pal">枕頭夥伴</string>
+    <string name="fuel_gauge">油量表</string>
+
+    <!-- Walkthrough -->
+    <string name="walkthrough_drive_title">駕駛</string>
+    <string name="walkthrough_drive_desc">透過即時面部偵測監控駕駛時的警覺度</string>
+    <string name="walkthrough_buddy_title">夥伴</string>
+    <string name="walkthrough_buddy_desc">你的警覺夥伴全天追蹤你的精力水平</string>
+    <string name="walkthrough_history_title">駕駛歷史</string>
+    <string name="walkthrough_history_desc">回顧過去的駕駛、警報和駕駛模式</string>
+    <string name="walkthrough_insights_title">分析</string>
+    <string name="walkthrough_insights_desc">根據你的駕駛習慣獲取個人化建議</string>
+    <string name="walkthrough_scent_title">香氛提醒</string>
+    <string name="walkthrough_scent_desc">當偵測到疲勞時，連接的香氛裝置會啟動以幫助喚醒你</string>
+</resources>

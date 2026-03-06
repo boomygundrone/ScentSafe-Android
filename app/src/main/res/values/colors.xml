@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#B8963F</color>
+    <color name="brand_primary_light">#D4BA6A</color>
+    <color name="brand_primary_dark">#8A6A24</color>
+    <color name="brand_secondary">#3A6B8C</color>
+
+    <color name="success">#22C55E</color>
+    <color name="success_light">#DCFCE7</color>
+    <color name="warning">#F59E0B</color>
+    <color name="warning_light">#FEF3C7</color>
+    <color name="danger">#EF4444</color>
+    <color name="danger_light">#FEE2E2</color>
+
+    <color name="fixed_success">#00C853</color>
+    <color name="fixed_warning">#FFAB00</color>
+    <color name="fixed_danger">#D50000</color>
+
+    <color name="surface_background">#F5F4F0</color>
+    <color name="surface_card">#FFFFFF</color>
+
+    <color name="on_surface_high">#0D1B2A</color>
+    <color name="on_surface_medium">#4A5568</color>
+    <color name="on_surface_low">#8896A6</color>
+    <color name="on_primary">#1B1400</color>
+
+    <color name="stroke_color">#D8D6D0</color>
+    <color name="divider">#E8E6E0</color>
+
+    <color name="progress_filled">#B8963F</color>
+    <color name="progress_empty">#E8E0CC</color>
+
+    <color name="splash_navy">#0D1B2A</color>
+    <color name="splash_navy_85">#D90D1B2A</color>
+
+    <color name="white">#FFFFFF</color>
+
+    <color name="chip_language_selector">#1A2A3A</color>
+
+    <color name="state_normal_bg">#0A1F14</color>
+    <color name="state_warning_bg">#523800</color>
+    <color name="state_danger_bg">#610A0A</color>
+</resources>

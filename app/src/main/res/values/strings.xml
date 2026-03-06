@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ScentSafe</string>
+
+    <!-- Login -->
+    <string name="continue_as_guest">Continue as Guest</string>
+    <string name="terms_title">Terms &amp; Conditions</string>
+    <string name="accept">Accept</string>
+    <string name="decline">Decline</string>
+    <string name="i_agree_terms">I have read and agree to the terms and conditions</string>
+
+    <!-- Onboarding -->
+    <string name="calibrate_face">Calibrate Face</string>
+    <string name="device_setup">Device Setup</string>
+    <string name="guided_calibration">System Check</string>
+    <string name="feature_walkthrough">Feature Walkthrough</string>
+    <string name="onboarding_complete">You\'re All Set!</string>
+    <string name="enter_scentsafe">Enter ScentSafe</string>
+    <string name="skip">Skip</string>
+    <string name="next">Next</string>
+    <string name="begin">Begin</string>
+    <string name="im_ready">I\'m Ready</string>
+    <string name="start_driving">Start Driving</string>
+    <string name="got_it">Got It!</string>
+    <string name="start_check">Start Check</string>
+    <string name="continue_text">Continue</string>
+    <string name="retry">Retry</string>
+
+    <!-- Calibration Steps -->
+    <string name="step_neutral">Step 1: Look at the camera naturally</string>
+    <string name="step_eyes_closed">Step 2: Close your eyes gently</string>
+    <string name="step_mouth_open">Step 3: Open your mouth wide (yawn)</string>
+
+    <!-- Tabs -->
+    <string name="tab_drive">Drive</string>
+    <string name="tab_history">History</string>
+    <string name="tab_buddy">Buddy</string>
+    <string name="tab_insights">Insights</string>
+    <string name="tab_settings">Settings</string>
+
+    <!-- Driving Mode -->
+    <string name="start_drive">Start Drive</string>
+    <string name="end_drive">End Drive</string>
+    <string name="tap_start_drive_below">Tap Start Drive below</string>
+    <string name="calibrating">Calibrating… %1$d/%2$d</string>
+    <string name="eye_fatigue">Eye Fatigue</string>
+    <string name="drowsiness">Drowsiness</string>
+    <string name="focus">Focus</string>
+
+    <!-- States -->
+    <string name="state_normal">NORMAL</string>
+    <string name="state_warning">WARNING</string>
+    <string name="state_danger">DANGER</string>
+
+    <!-- Alertness Dashboard -->
+    <string name="alertness">Alertness</string>
+    <string name="driving_behavior">Driving Behavior</string>
+    <string name="points">points</string>
+    <string name="perfect_rides">Perfect Rides</string>
+    <string name="take_a_rest">Take a Rest</string>
+    <string name="im_back">I\'m Back!</string>
+    <string name="resting">Resting…</string>
+    <string name="min_to_full_recharge">%d min to full recharge</string>
+    <string name="ride_history">Ride History</string>
+    <string name="rides_count">%d rides</string>
+    <string name="ai_insights">AI Insights</string>
+    <string name="more_insights_coming">More personalized insights coming soon</string>
+
+    <!-- Ride History -->
+    <string name="no_rides_yet">No rides yet</string>
+    <string name="start_driving_to_see_history">Start driving to see your history here.</string>
+    <string name="perfect">Perfect</string>
+    <string name="total_rides">Total Rides</string>
+    <string name="avg_score">Avg Score</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="device_calibration">Device &amp; Calibration</string>
+    <string name="bluetooth_device">Bluetooth Device</string>
+    <string name="connected">Connected</string>
+    <string name="not_connected">Not connected</string>
+    <string name="recalibrate">Recalibrate your baseline face metrics</string>
+    <string name="appearance">Appearance</string>
+    <string name="light">Light</string>
+    <string name="dark">Dark</string>
+    <string name="switch_theme">Switch between Dark and Light mode</string>
+    <string name="text_size">Text Size</string>
+    <string name="alertness_buddy">Alertness Buddy</string>
+    <string name="choose_buddy">Choose Buddy</string>
+    <string name="shift_mode">Shift Mode</string>
+    <string name="shift_mode_desc">Show shift progress on time arc</string>
+    <string name="shift_start">Shift Start</string>
+    <string name="shift_end">Shift End</string>
+    <string name="preferences">Preferences</string>
+    <string name="sound_alerts">Sound Alerts</string>
+    <string name="sound_alerts_desc">Configure warning and drowsiness sounds</string>
+    <string name="language">Language</string>
+    <string name="faq_help">FAQ &amp; Help</string>
+    <string name="faq_help_desc">Learn how to use ScentSafe</string>
+    <string name="about">About</string>
+    <string name="version">Version 1.0.0</string>
+    <string name="select_language">Select Language</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- BLE -->
+    <string name="bluetooth_devices">Bluetooth Devices</string>
+    <string name="scanning_for_devices">Scanning for devices…</string>
+    <string name="unknown_device">Unknown Device</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="scan">Scan</string>
+    <string name="stop">Stop</string>
+    <string name="close">Close</string>
+
+    <!-- Sleep Check -->
+    <string name="sleep_check_title">How did you sleep?</string>
+    <string name="sleep_check_desc">Your sleep quality affects driving alertness</string>
+    <string name="confirm">Confirm</string>
+    <string name="lets_go">Let\'s Go!</string>
+
+    <!-- Characters -->
+    <string name="battery_buddy">Battery Buddy</string>
+    <string name="sleepy_cat">Sleepy Cat</string>
+    <string name="coffee_buddy">Coffee Buddy</string>
+    <string name="night_owl">Night Owl</string>
+    <string name="pillow_pal">Pillow Pal</string>
+    <string name="fuel_gauge">Fuel Gauge</string>
+
+    <!-- Walkthrough -->
+    <string name="walkthrough_drive_title">Drive</string>
+    <string name="walkthrough_drive_desc">Monitor your alertness while driving with real-time face detection</string>
+    <string name="walkthrough_buddy_title">Buddy</string>
+    <string name="walkthrough_buddy_desc">Your alertness companion tracks your energy level throughout the day</string>
+    <string name="walkthrough_history_title">Ride History</string>
+    <string name="walkthrough_history_desc">Review past rides, alerts, and your driving patterns</string>
+    <string name="walkthrough_insights_title">Insights</string>
+    <string name="walkthrough_insights_desc">Get personalized tips based on your driving habits</string>
+    <string name="walkthrough_scent_title">Scent Alerts</string>
+    <string name="walkthrough_scent_desc">When drowsiness is detected, your connected scent device activates to help wake you up</string>
+</resources>
